@@ -4,8 +4,7 @@ Primitives for comparing statistical experiments: the Le Cam deficiency between
 two finite experiments, the probability distances it is built on, and the
 Gaussian closed forms.
 
-Used by [ReliabilityLayer](https://github.com/denizakdemir/ReliabilityLayer)
-(conformal prediction under distribution shift). Parity tests pin it against the
+Parity tests pin it against the
 independent implementations in [AEGIS](https://github.com/denizakdemir/AEGIS)
 (Python) and [causaldef](https://github.com/denizakdemir/causaldef) (R).
 
